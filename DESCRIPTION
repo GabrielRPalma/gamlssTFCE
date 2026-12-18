@@ -1,0 +1,46 @@
+Package: gamlssTFCE
+Type: Package
+Title: GAMLSS-Based Threshold-Free Cluster Enhancement for EEG Data
+Version: 0.4.0
+Authors@R:
+    person("Gabriel", "Rodrigues Palma", email = "gabrielrpalma2@gmail.com",
+           role = c("aut", "cre", "cph"),
+           comment = c(Website = "https://www.gabrielrpalma.com"))
+Description: A flexible pipeline for spatially-corrected hypothesis testing of
+    event-related potential (ERP) / EEG data using Generalised Additive Models
+    for Location, Scale and Shape (GAMLSS) combined with Threshold-Free Cluster
+    Enhancement (TFCE) and permutation-based family-wise-error control. The
+    package lets users (1) choose a pool of candidate response distributions and
+    select the best-fitting GAMLSS family per electrode, (2) specify the model
+    equation (right-hand side of the formula) freely, (3) obtain TFCE-corrected
+    p-values and statistics for a chosen effect through a single wrapper, and
+    (4) perform hierarchical testing from interaction to main effects to split
+    (sub-group) effects. Developed for the SART replication study.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.0.0)
+Imports:
+    gamlss,
+    gamlss.dist,
+    dplyr,
+    rlang,
+    future,
+    furrr,
+    grDevices,
+    graphics,
+    stats,
+    utils,
+    Rcpp
+LinkingTo:
+    Rcpp
+Suggests:
+    igraph,
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Roxygen: list(markdown = TRUE)
+URL: https://github.com/GabrielRPalma/gamlssTFCE, https://www.gabrielrpalma.com
+BugReports: https://github.com/GabrielRPalma/gamlssTFCE/issues
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0

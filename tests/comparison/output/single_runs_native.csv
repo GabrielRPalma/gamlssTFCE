@@ -1,0 +1,31 @@
+"scenario","label","method","n_sig","true_pos","false_pos","n_true","min_p","cluster_median_p","null_median","null_q95","secs"
+"S1_null","Null: no group effect anywhere (sex 0.3, age 0.2)","smith",0,0,0,0,0.291417165668663,NA,251.583396622032,1029.08456393022,0.999
+"S1_null","Null: no group effect anywhere (sex 0.3, age 0.2)","freedman_lane",0,0,0,0,0.241516966067864,NA,227.62277694009,955.57860372703,0.742
+"S1_null","Null: no group effect anywhere (sex 0.3, age 0.2)","labels",0,0,0,0,0.259481037924152,NA,244.398146458604,935.276230361441,1.464
+"S2_cluster","Cluster signal: group effect 0.8 on a 12-electrode vertex cluster","smith",1,1,0,12,0.0239520958083832,0.621756487025948,250.570626713149,1061.37596886292,0.271
+"S2_cluster","Cluster signal: group effect 0.8 on a 12-electrode vertex cluster","freedman_lane",1,1,0,12,0.0139720558882236,0.593812375249501,231.516338775232,956.293530856042,0.71
+"S2_cluster","Cluster signal: group effect 0.8 on a 12-electrode vertex cluster","labels",1,1,0,12,0.0139720558882236,0.610778443113772,242.952770395535,956.07979903682,1.527
+"S3_confound_null","Confounded covariate, null: age +1 SD in group 1, age effect 0.6, no group effect","smith",0,0,0,0,0.167664670658683,NA,235.205384658136,1148.16789704245,0.292
+"S3_confound_null","Confounded covariate, null: age +1 SD in group 1, age effect 0.6, no group effect","freedman_lane",0,0,0,0,0.12375249500998,NA,227.58346881165,852.587758875764,0.686
+"S3_confound_null","Confounded covariate, null: age +1 SD in group 1, age effect 0.6, no group effect","labels",0,0,0,0,0.115768463073852,NA,239.206596040258,1003.65086480899,1.518
+"S4_confound_signal","Confounded covariate + cluster signal: as S3 with group effect 0.8 on the cluster","smith",1,1,0,12,0.00598802395209581,0.427145708582834,235.24021589928,1141.4484822225,0.268000000000001
+"S4_confound_signal","Confounded covariate + cluster signal: as S3 with group effect 0.8 on the cluster","freedman_lane",1,1,0,12,0.0139720558882236,0.3812375249501,223.672240620919,847.375091662129,0.718
+"S4_confound_signal","Confounded covariate + cluster signal: as S3 with group effect 0.8 on the cluster","labels",1,1,0,12,0.00998003992015968,0.404191616766467,234.994681929914,1029.92886016719,1.612
+"S5_interaction_null","Interaction null: strong main effects (group 0.8, sex 0.8), no group x sex","smith",0,0,0,0,0.904191616766467,NA,259.527365987905,1076.86582636032,0.267000000000001
+"S5_interaction_null","Interaction null: strong main effects (group 0.8, sex 0.8), no group x sex","freedman_lane",0,0,0,0,0.912175648702595,NA,275.275567062023,1082.94611365037,0.718
+"S5_interaction_null","Interaction null: strong main effects (group 0.8, sex 0.8), no group x sex","labels",0,0,0,0,0.772455089820359,NA,209.076001468769,972.343937621596,2.71
+"S6_interaction_signal","Interaction signal: main effects as S5 plus group x sex = 1.0 on the cluster","smith",0,0,0,12,0.570858283433134,1,258.707208282342,1076.76110594925,0.272
+"S6_interaction_signal","Interaction signal: main effects as S5 plus group x sex = 1.0 on the cluster","freedman_lane",0,0,0,12,0.588822355289421,1,272.993957834884,1058.07314050625,0.754000000000001
+"S6_interaction_signal","Interaction signal: main effects as S5 plus group x sex = 1.0 on the cluster","labels",0,0,0,12,0.439121756487026,1,199.827630978,1006.66719508967,2.674
+"S7_gamma_cluster","Gamma family (log link) with cluster signal: group effect 0.5 on the cluster","smith",1,1,0,12,0.0239520958083832,1,225.677903867653,925.629657014881,0.440000000000001
+"S7_gamma_cluster","Gamma family (log link) with cluster signal: group effect 0.5 on the cluster","freedman_lane",2,1,1,12,0.0199600798403194,1,194.715569292199,746.690948068714,1.26
+"S7_gamma_cluster","Gamma family (log link) with cluster signal: group effect 0.5 on the cluster","labels",1,1,0,12,0.0179640718562874,0.998003992015968,233.758271729035,859.328379357339,1.717
+"S8_strong_cluster","Strong cluster signal: group effect 1.5 on the 12-electrode cluster","smith",11,11,0,12,0.00199600798403194,0.00199600798403194,249.639976047438,1067.39183696712,0.268000000000001
+"S8_strong_cluster","Strong cluster signal: group effect 1.5 on the 12-electrode cluster","freedman_lane",11,11,0,12,0.00199600798403194,0.00399201596806387,231.516643394298,956.18267623147,0.718
+"S8_strong_cluster","Strong cluster signal: group effect 1.5 on the 12-electrode cluster","labels",11,11,0,12,0.00199600798403194,0.00199600798403194,241.662162190063,1007.88600916843,1.57
+"S9_strong_confound","Strong cluster signal with confounded age: as S8 with age +1 SD in group 1, age effect 0.6","smith",12,12,0,12,0.00199600798403194,0.00199600798403194,233.082396418896,1192.66244041479,0.272000000000002
+"S9_strong_confound","Strong cluster signal with confounded age: as S8 with age +1 SD in group 1, age effect 0.6","freedman_lane",12,12,0,12,0.00199600798403194,0.00399201596806387,228.128717766661,850.0473575132,0.743000000000002
+"S9_strong_confound","Strong cluster signal with confounded age: as S8 with age +1 SD in group 1, age effect 0.6","labels",12,12,0,12,0.00199600798403194,0.00199600798403194,232.63155713216,1035.22668814949,1.546
+"S10_strong_interaction","Strong interaction: main effects as S5 plus group x sex = 2.0 on the cluster","smith",4,4,0,12,0.0119760479041916,0.30439121756487,259.480054277295,1065.48255196156,0.27
+"S10_strong_interaction","Strong interaction: main effects as S5 plus group x sex = 2.0 on the cluster","freedman_lane",4,4,0,12,0.0119760479041916,0.335329341317365,272.422152942656,1040.14270390591,0.750999999999998
+"S10_strong_interaction","Strong interaction: main effects as S5 plus group x sex = 2.0 on the cluster","labels",4,4,0,12,0.0159680638722555,0.2375249500998,198.317107240003,1007.00525758493,2.761

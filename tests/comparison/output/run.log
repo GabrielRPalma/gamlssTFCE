@@ -1,0 +1,292 @@
+Topology: 128 electrodes, neighbours per electrode 3-8 (median 7); signal cluster = 1,4,3,6,2,9,7,5,14,11,8,12
+
+[S1_null] Null: no group effect anywhere (sex 0.3, age 0.2)
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     0        0         0 0.291     1029 12.8
+ freedman_lane     0        0         0 0.242      956 22.8
+        labels     0        0         0 0.259      935 11.6
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        0          0          0      0.939
+         smith        labels        0          0          0      0.873
+ freedman_lane        labels        0          0          0      0.928
+ max_abs_dp
+     0.0679
+     0.0319
+     0.0479
+
+[S2_cluster] Cluster signal: group effect 0.8 on a 12-electrode vertex cluster
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     1        1         0 0.024     1061 11.1
+ freedman_lane     1        1         0 0.014      956 21.1
+        labels     1        1         0 0.014      956 10.5
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        1          0          0      0.976
+         smith        labels        1          0          0      0.951
+ freedman_lane        labels        1          0          0      0.974
+ max_abs_dp
+     0.0579
+     0.0299
+     0.0459
+
+[S3_confound_null] Confounded covariate, null: age +1 SD in group 1, age effect 0.6, no group effect
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     0        0         0 0.168     1148 10.7
+ freedman_lane     0        0         0 0.124      853 21.3
+        labels     0        0         0 0.116     1004 10.8
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        0          0          0      0.810
+         smith        labels        0          0          0      0.769
+ freedman_lane        labels        0          0          0      0.952
+ max_abs_dp
+     0.0439
+     0.0519
+     0.0240
+
+[S4_confound_signal] Confounded covariate + cluster signal: as S3 with group effect 0.8 on the cluster
+        method n_sig true_pos false_pos   min_p null_q95 secs
+         smith     1        1         0 0.00599     1141 10.7
+ freedman_lane     1        1         0 0.01397      847 21.4
+        labels     1        1         0 0.00998     1030 10.9
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        1          0          0      0.922
+         smith        labels        1          0          0      0.903
+ freedman_lane        labels        1          0          0      0.981
+ max_abs_dp
+     0.0459
+     0.0479
+     0.0259
+
+[S5_interaction_null] Interaction null: strong main effects (group 0.8, sex 0.8), no group x sex
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     0        0         0 0.904     1077 11.1
+ freedman_lane     0        0         0 0.912     1083 21.5
+        labels     0        0         0 0.772      972 20.1
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        0          0          0      0.823
+         smith        labels        0          0          0      0.823
+ freedman_lane        labels        0          0          0      1.000
+ max_abs_dp
+      0.014
+      0.132
+      0.140
+
+[S6_interaction_signal] Interaction signal: main effects as S5 plus group x sex = 1.0 on the cluster
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     0        0         0 0.571     1077 10.7
+ freedman_lane     0        0         0 0.589     1058 20.8
+        labels     0        0         0 0.439     1007 19.7
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        0          0          0      0.912
+         smith        labels        0          0          0      0.912
+ freedman_lane        labels        0          0          0      1.000
+ max_abs_dp
+      0.018
+      0.148
+      0.150
+
+[S7_gamma_cluster] Gamma family (log link) with cluster signal: group effect 0.5 on the cluster
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     1        1         0 0.024      926 13.0
+ freedman_lane     2        1         1 0.020      747 25.7
+        labels     1        1         0 0.018      859 13.1
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        1          0          1      1.000
+         smith        labels        1          0          0      0.865
+ freedman_lane        labels        1          1          0      0.865
+ max_abs_dp
+     0.0659
+     0.0299
+     0.0758
+
+[S8_strong_cluster] Strong cluster signal: group effect 1.5 on the 12-electrode cluster
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith    11       11         0 0.002     1067 10.5
+ freedman_lane    11       11         0 0.002      956 20.2
+        labels    11       11         0 0.002     1008 10.2
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane       11          0          0      1.000
+         smith        labels       11          0          0      0.979
+ freedman_lane        labels       11          0          0      0.978
+ max_abs_dp
+     0.0519
+     0.0299
+     0.0379
+
+[S9_strong_confound] Strong cluster signal with confounded age: as S8 with age +1 SD in group 1, age effect 0.6
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith    12       12         0 0.002     1193 10.3
+ freedman_lane    12       12         0 0.002      850 20.6
+        labels    12       12         0 0.002     1035 10.7
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane       12          0          0      0.923
+         smith        labels       12          0          0      0.908
+ freedman_lane        labels       12          0          0      0.982
+ max_abs_dp
+     0.0359
+     0.0459
+     0.0220
+
+[S10_strong_interaction] Strong interaction: main effects as S5 plus group x sex = 2.0 on the cluster
+        method n_sig true_pos false_pos min_p null_q95 secs
+         smith     4        4         0 0.012     1065 10.7
+ freedman_lane     4        4         0 0.012     1040 20.8
+        labels     4        4         0 0.016     1007 19.8
+             a             b sig_both sig_only_a sig_only_b spearman_p
+         smith freedman_lane        4          0          0      0.937
+         smith        labels        4          0          0      0.937
+ freedman_lane        labels        4          0          0      1.000
+ max_abs_dp
+     0.0419
+     0.1677
+     0.1637
+
+[replicates] S1_null x 20
+  rep  1  smith min_p=0.376 | freedman_lane min_p=0.376 | labels min_p=0.366
+  rep  2  smith min_p=0.644 | freedman_lane min_p=0.564 | labels min_p=0.604
+  rep  3  smith min_p=0.832 | freedman_lane min_p=0.901 | labels min_p=0.861
+  rep  4  smith min_p=0.802 | freedman_lane min_p=0.653 | labels min_p=0.752
+  rep  5  smith min_p=0.129 | freedman_lane min_p=0.149 | labels min_p=0.158
+  rep  6  smith min_p=0.802 | freedman_lane min_p=0.832 | labels min_p=0.703
+  rep  7  smith min_p=0.990 | freedman_lane min_p=0.990 | labels min_p=1.000
+  rep  8  smith min_p=0.248 | freedman_lane min_p=0.178 | labels min_p=0.139
+  rep  9  smith min_p=0.624 | freedman_lane min_p=0.614 | labels min_p=0.614
+  rep 10  smith min_p=0.475 | freedman_lane min_p=0.485 | labels min_p=0.416
+  rep 11  smith min_p=0.455 | freedman_lane min_p=0.386 | labels min_p=0.525
+  rep 12  smith min_p=0.050 | freedman_lane min_p=0.089 | labels min_p=0.079
+  rep 13  smith min_p=0.713 | freedman_lane min_p=0.842 | labels min_p=0.743
+  rep 14  smith min_p=0.713 | freedman_lane min_p=0.653 | labels min_p=0.723
+  rep 15  smith min_p=0.366 | freedman_lane min_p=0.317 | labels min_p=0.297
+  rep 16  smith min_p=0.812 | freedman_lane min_p=0.772 | labels min_p=0.752
+  rep 17  smith min_p=0.911 | freedman_lane min_p=0.901 | labels min_p=0.931
+  rep 18  smith min_p=0.089 | freedman_lane min_p=0.139 | labels min_p=0.139
+  rep 19  smith min_p=0.366 | freedman_lane min_p=0.347 | labels min_p=0.416
+  rep 20  smith min_p=0.149 | freedman_lane min_p=0.158 | labels min_p=0.208
+
+[replicates] S3_confound_null x 20
+  rep  1  smith min_p=0.822 | freedman_lane min_p=0.792 | labels min_p=0.802
+  rep  2  smith min_p=0.198 | freedman_lane min_p=0.267 | labels min_p=0.277
+  rep  3  smith min_p=0.069 | freedman_lane min_p=0.069 | labels min_p=0.059
+  rep  4  smith min_p=0.347 | freedman_lane min_p=0.307 | labels min_p=0.356
+  rep  5  smith min_p=0.188 | freedman_lane min_p=0.168 | labels min_p=0.198
+  rep  6  smith min_p=0.624 | freedman_lane min_p=0.653 | labels min_p=0.525
+  rep  7  smith min_p=0.891 | freedman_lane min_p=0.832 | labels min_p=0.871
+  rep  8  smith min_p=0.733 | freedman_lane min_p=0.614 | labels min_p=0.584
+  rep  9  smith min_p=0.356 | freedman_lane min_p=0.366 | labels min_p=0.396
+  rep 10  smith min_p=0.713 | freedman_lane min_p=0.653 | labels min_p=0.644
+  rep 11  smith min_p=0.772 | freedman_lane min_p=0.752 | labels min_p=0.802
+  rep 12  smith min_p=0.158 | freedman_lane min_p=0.168 | labels min_p=0.198
+  rep 13  smith min_p=0.980 | freedman_lane min_p=0.980 | labels min_p=1.000
+  rep 14  smith min_p=1.000 | freedman_lane min_p=1.000 | labels min_p=1.000
+  rep 15  smith min_p=0.337 | freedman_lane min_p=0.406 | labels min_p=0.317
+  rep 16  smith min_p=0.436 | freedman_lane min_p=0.436 | labels min_p=0.356
+  rep 17  smith min_p=0.901 | freedman_lane min_p=0.871 | labels min_p=0.931
+  rep 18  smith min_p=0.149 | freedman_lane min_p=0.099 | labels min_p=0.129
+  rep 19  smith min_p=0.426 | freedman_lane min_p=0.347 | labels min_p=0.436
+  rep 20  smith min_p=0.168 | freedman_lane min_p=0.218 | labels min_p=0.178
+
+[replicates] S5_interaction_null x 20
+  rep  1  smith min_p=0.465 | freedman_lane min_p=0.406 | labels min_p=0.267
+  rep  2  smith min_p=0.960 | freedman_lane min_p=0.891 | labels min_p=0.901
+  rep  3  smith min_p=0.119 | freedman_lane min_p=0.099 | labels min_p=0.129
+  rep  4  smith min_p=0.228 | freedman_lane min_p=0.208 | labels min_p=0.158
+  rep  5  smith min_p=0.634 | freedman_lane min_p=0.634 | labels min_p=0.495
+  rep  6  smith min_p=0.733 | freedman_lane min_p=0.723 | labels min_p=0.584
+  rep  7  smith min_p=0.248 | freedman_lane min_p=0.337 | labels min_p=0.238
+  rep  8  smith min_p=0.941 | freedman_lane min_p=0.861 | labels min_p=0.802
+  rep  9  smith min_p=0.545 | freedman_lane min_p=0.693 | labels min_p=0.584
+  rep 10  smith min_p=0.663 | freedman_lane min_p=0.683 | labels min_p=0.545
+  rep 11  smith min_p=0.386 | freedman_lane min_p=0.297 | labels min_p=0.228
+  rep 12  smith min_p=0.158 | freedman_lane min_p=0.178 | labels min_p=0.089
+  rep 13  smith min_p=0.158 | freedman_lane min_p=0.129 | labels min_p=0.089
+  rep 14  smith min_p=0.356 | freedman_lane min_p=0.317 | labels min_p=0.218
+  rep 15  smith min_p=0.653 | freedman_lane min_p=0.713 | labels min_p=0.545
+  rep 16  smith min_p=0.020 | freedman_lane min_p=0.030 | labels min_p=0.020
+  rep 17  smith min_p=0.327 | freedman_lane min_p=0.327 | labels min_p=0.356
+  rep 18  smith min_p=0.030 | freedman_lane min_p=0.040 | labels min_p=0.030
+  rep 19  smith min_p=0.901 | freedman_lane min_p=0.861 | labels min_p=0.683
+  rep 20  smith min_p=0.406 | freedman_lane min_p=0.287 | labels min_p=0.317
+
+[replicates] S2_cluster x 20
+  rep  1  smith min_p=0.040 | freedman_lane min_p=0.020 | labels min_p=0.020
+  rep  2  smith min_p=0.218 | freedman_lane min_p=0.139 | labels min_p=0.168
+  rep  3  smith min_p=0.020 | freedman_lane min_p=0.010 | labels min_p=0.050
+  rep  4  smith min_p=0.020 | freedman_lane min_p=0.010 | labels min_p=0.030
+  rep  5  smith min_p=0.030 | freedman_lane min_p=0.040 | labels min_p=0.059
+  rep  6  smith min_p=0.010 | freedman_lane min_p=0.020 | labels min_p=0.020
+  rep  7  smith min_p=0.040 | freedman_lane min_p=0.020 | labels min_p=0.010
+  rep  8  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep  9  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep 10  smith min_p=0.059 | freedman_lane min_p=0.079 | labels min_p=0.069
+  rep 11  smith min_p=0.198 | freedman_lane min_p=0.168 | labels min_p=0.297
+  rep 12  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.020
+  rep 13  smith min_p=0.040 | freedman_lane min_p=0.010 | labels min_p=0.069
+  rep 14  smith min_p=0.119 | freedman_lane min_p=0.149 | labels min_p=0.119
+  rep 15  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep 16  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep 17  smith min_p=0.020 | freedman_lane min_p=0.030 | labels min_p=0.020
+  rep 18  smith min_p=0.020 | freedman_lane min_p=0.010 | labels min_p=0.020
+  rep 19  smith min_p=0.020 | freedman_lane min_p=0.010 | labels min_p=0.040
+  rep 20  smith min_p=0.010 | freedman_lane min_p=0.030 | labels min_p=0.010
+
+[replicates] S4_confound_signal x 20
+  rep  1  smith min_p=0.069 | freedman_lane min_p=0.059 | labels min_p=0.040
+  rep  2  smith min_p=0.178 | freedman_lane min_p=0.267 | labels min_p=0.248
+  rep  3  smith min_p=0.050 | freedman_lane min_p=0.040 | labels min_p=0.040
+  rep  4  smith min_p=0.119 | freedman_lane min_p=0.158 | labels min_p=0.158
+  rep  5  smith min_p=0.020 | freedman_lane min_p=0.020 | labels min_p=0.059
+  rep  6  smith min_p=0.030 | freedman_lane min_p=0.010 | labels min_p=0.020
+  rep  7  smith min_p=0.020 | freedman_lane min_p=0.129 | labels min_p=0.069
+  rep  8  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep  9  smith min_p=0.010 | freedman_lane min_p=0.010 | labels min_p=0.010
+  rep 10  smith min_p=0.257 | freedman_lane min_p=0.228 | labels min_p=0.218
+  rep 11  smith min_p=0.158 | freedman_lane min_p=0.158 | labels min_p=0.188
+  rep 12  smith min_p=0.089 | freedman_lane min_p=0.139 | labels min_p=0.149
+  rep 13  smith min_p=0.020 | freedman_lane min_p=0.010 | labels min_p=0.050
+  rep 14  smith min_p=0.287 | freedman_lane min_p=0.317 | labels min_p=0.396
+  rep 15  smith min_p=0.010 | freedman_lane min_p=0.030 | labels min_p=0.020
+  rep 16  smith min_p=0.030 | freedman_lane min_p=0.010 | labels min_p=0.020
+  rep 17  smith min_p=0.040 | freedman_lane min_p=0.050 | labels min_p=0.020
+  rep 18  smith min_p=0.040 | freedman_lane min_p=0.020 | labels min_p=0.030
+  rep 19  smith min_p=0.079 | freedman_lane min_p=0.030 | labels min_p=0.050
+  rep 20  smith min_p=0.030 | freedman_lane min_p=0.030 | labels min_p=0.030
+              scenario        method n_reps fwer    fwer_se cluster_power
+1              S1_null freedman_lane     20 0.00 0.00000000    0.00000000
+2              S1_null        labels     20 0.00 0.00000000    0.00000000
+3              S1_null         smith     20 0.05 0.04873397    0.00000000
+4           S2_cluster freedman_lane     20 0.05 0.04873397    0.15000000
+5           S2_cluster        labels     20 0.05 0.04873397    0.13333333
+6           S2_cluster         smith     20 0.05 0.04873397    0.12500000
+7     S3_confound_null freedman_lane     20 0.00 0.00000000    0.00000000
+8     S3_confound_null        labels     20 0.00 0.00000000    0.00000000
+9     S3_confound_null         smith     20 0.00 0.00000000    0.00000000
+10  S4_confound_signal freedman_lane     20 0.00 0.00000000    0.05833333
+11  S4_confound_signal        labels     20 0.00 0.00000000    0.06666667
+12  S4_confound_signal         smith     20 0.00 0.00000000    0.06250000
+13 S5_interaction_null freedman_lane     20 0.10 0.06708204    0.00000000
+14 S5_interaction_null        labels     20 0.10 0.06708204    0.00000000
+15 S5_interaction_null         smith     20 0.10 0.06708204    0.00000000
+   any_true_detected mean_secs
+1                0.0   4.59490
+2                0.0   2.36835
+3                0.0   2.58950
+4                0.8   4.60105
+5                0.7   2.36835
+6                0.8   2.59820
+7                0.0   4.80635
+8                0.0   2.48515
+9                0.0   2.72470
+10               0.6   4.82920
+11               0.6   2.44410
+12               0.6   2.67395
+13               0.0   4.73545
+14               0.0   4.21845
+15               0.0   2.71725
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+Done. Outputs in tests/comparison/output 
+exit 0

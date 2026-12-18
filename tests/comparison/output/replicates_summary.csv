@@ -1,0 +1,16 @@
+"scenario","method","n_reps","fwer","fwer_se","cluster_power","any_true_detected","mean_secs"
+"S1_null","freedman_lane",20,0,0,0,0,4.59489999999999
+"S1_null","labels",20,0,0,0,0,2.36834999999999
+"S1_null","smith",20,0.05,0.0487339717240448,0,0,2.5895
+"S2_cluster","freedman_lane",20,0.05,0.0487339717240448,0.15,0.8,4.60105
+"S2_cluster","labels",20,0.05,0.0487339717240448,0.133333333333333,0.7,2.36834999999999
+"S2_cluster","smith",20,0.05,0.0487339717240448,0.125,0.8,2.59820000000003
+"S3_confound_null","freedman_lane",20,0,0,0,0,4.80635
+"S3_confound_null","labels",20,0,0,0,0,2.48515
+"S3_confound_null","smith",20,0,0,0,0,2.72469999999998
+"S4_confound_signal","freedman_lane",20,0,0,0.0583333333333333,0.6,4.82920000000001
+"S4_confound_signal","labels",20,0,0,0.0666666666666667,0.6,2.4441
+"S4_confound_signal","smith",20,0,0,0.0625,0.6,2.67395000000001
+"S5_interaction_null","freedman_lane",20,0.1,0.0670820393249937,0,0,4.73545
+"S5_interaction_null","labels",20,0.1,0.0670820393249937,0,0,4.21845000000001
+"S5_interaction_null","smith",20,0.1,0.0670820393249937,0,0,2.71725
